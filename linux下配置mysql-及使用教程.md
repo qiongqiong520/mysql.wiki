@@ -6,9 +6,9 @@ $sudo apt install mysql-client-5.7 根据英文提示往下执行，一般选择
 $sudo mysql - root -p
 $(password) root/rootpassword
 - [ ] 进入mysql
-$show databases;
-$show tables;
-$use database;
-$select * from table_name;
-$delete key from tables;
-$ create databases（key1.key2,key3)(value1,value2,value3);
+- $show databases;
+- $show tables;
+- $use database;
+- $select * from table_name;
+- $delete key from tables;
+- $ create databases（key1.key2,key3)(value1,value2,value3);
